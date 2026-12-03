@@ -81,8 +81,7 @@
                         <th>Modalidade</th>
                         <th>Professor</th>
                         <th>Dia da semana</th>
-                        <th>Início</th>
-                        <th>Término</th>
+                        <th>Horário</th>
                         <th>Vagas disponíveis</th>
                         <th>Inscrição</th>
                     </tr>
@@ -101,8 +100,7 @@
                             {{ dias_semana.get(aula[4], 'Não informado') }}
                         </td>
 
-                        <td>{{ aula[5] }}</td>
-                        <td>{{ aula[6] }}</td>
+                        <td>{{ aula[5] }} - {{ aula[6] }}</td>
 
                         <td>
                             {{ [0, aula[3] - aula[7]] | max }}
@@ -175,7 +173,7 @@
                     {% else %}
 
                     <tr>
-                        <td colspan="7" class="sem-aulas">
+                        <td colspan="6" class="sem-aulas">
                             Nenhuma aula com vagas disponível no momento.
                         </td>
                     </tr>

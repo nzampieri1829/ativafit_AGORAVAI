@@ -121,8 +121,12 @@
 
                 <div class="botoes">
 
-                    <a href="{{ url_for('escolher_tipo_usuario') }}" class="botao botao-principal">
-                        + Cadastrar usuário
+                    <a href="{{ url_for('cadastrar_modalidade') }}" class="botao botao-modalidade">
+                        + Nova modalidade
+                    </a>
+
+                    <a href="{{ url_for('listar_modalidades') }}" class="botao botao-modalidade">
+                        Ver modalidades
                     </a>
 
                     <a href="{{ url_for('cadastrar_aula') }}" class="botao botao-principal">
@@ -133,18 +137,14 @@
                         Ver grade de aulas
                     </a>
 
-                    <a href="{{ url_for('cadastrar_modalidade') }}"
-                       class="botao botao-modalidade">
-                        + Nova modalidade
+                    <a href="{{ url_for('escolher_tipo_usuario') }}" class="botao botao-principal">
+                        + Cadastrar usuario
                     </a>
 
-                    <a href="{{ url_for('listar_modalidades') }}"
-                       class="botao botao-modalidade">
-                        Ver modalidades
-                    </a>
                     <a href="{{ url_for('relatorio_aulas', tipo='esgotadas') }}" class="botao">
                         PDF: aulas esgotadas
                     </a>
+
                     <a href="{{ url_for('relatorio_aulas', tipo='com_vagas') }}" class="botao">
                         PDF: aulas com vagas
                     </a>

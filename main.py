@@ -11,7 +11,7 @@ bcrypt = Bcrypt(app)
 
 # Conexão com o banco
 host = 'localhost'
-database = r'C:\Users\Aluno\Downloads\BancodadosATFC\TRABALHOATFIT.FDB'
+database = r'C:\Users\Aluno\Desktop\ativafit_AGORAVAI\TRABALHOATFIT.FDB'
 user = 'sysdba'
 password = 'sysdba'
 

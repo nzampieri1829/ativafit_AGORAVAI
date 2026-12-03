@@ -86,8 +86,7 @@
                         <th>Modalidade</th>
                         <th>Professor</th>
                         <th>Dia da semana</th>
-                        <th>Horário de início</th>
-                        <th>Horário de término</th>
+                        <th>Horário</th>
                         <th>Ocupação</th>
                         <th>Ações</th>
                     </tr>
@@ -102,8 +101,7 @@
                         <!-- A rota já converteu o dia para inteiro -->
                         <td>{{ dias_semana.get(aula[4], 'Não informado') }}</td>
 
-                        <td>{{ aula[5] }}</td>
-                        <td>{{ aula[6] }}</td>
+                        <td>{{ aula[5] }} - {{ aula[6] }}</td>
                         <td>{{ aula[7] }} / {{ aula[3] }} alunos</td>
 
                         <td class="acoes-tabela">
@@ -129,7 +127,7 @@
 
                     {% else %}
                     <tr>
-                        <td colspan="7" class="sem-aulas">
+                        <td colspan="6" class="sem-aulas">
                             Nenhuma aula cadastrada.
                         </td>
                     </tr>
